@@ -1,1 +1,1 @@
-Welcome to the practice wiki!
+여기는 (제가 좋아하는) 여러가지 분야의 팁들을 모아놓은 곳입니다.
