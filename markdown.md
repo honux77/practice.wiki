@@ -63,4 +63,4 @@ Teemo | Bad
 ### 이모티콘
 www.emoji-cheat-sheet.com 참조
 
-:+1: :sparkiles: :tada: :octocat:
+:+1: :sparkles: :tada: :octocat:
