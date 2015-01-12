@@ -35,3 +35,5 @@ wow님께서 말씀하시길:
 \. dot \[ \] square brackets
 
 \! exclamation mark
+
+@javajigi 
