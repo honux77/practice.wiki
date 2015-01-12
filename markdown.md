@@ -1,7 +1,9 @@
+### 헤더 
 # This is a h1 tag
 ## This is a h2 tag
 ###### This is a h6 tag
 
+### 아이템
 * Item 1
 * Item 2 
   * Item 2a
@@ -12,18 +14,22 @@
   1. Item 2-1
   2. Item 2-2
 
+### 이미지
 [[ https://octodex.github.com/images/megacat-2.png| height=100px | height= 100px]]
 
+### 링크
 https://www.github.com
 
 [github](https://www.github.com)
 
+### 인용
 wow님께서 말씀하시길:
 
 > 호드는 얼라하기 나름
 
 > 시간은 금이라구 친구
 
+### 이스케이프 문자
 \* asterisk \\ backslash
 
 \( \)parenthesis \` backtick 
@@ -36,4 +42,25 @@ wow님께서 말씀하시길:
 
 \! exclamation mark
 
-@javajigi 
+### 작업 목록
+- [x] 완료 아이템
+- [ ] 아직 미완료 아이템
+
+
+### 코드 블록
+```javascript
+var test = function() {
+  console.log("hello, javascript");
+}
+```
+
+### 테이블
+Champ | Property
+------| ---------
+Leona | Good
+Teemo | Bad
+
+### 이모티콘
+www.emoji-cheat-sheet.com 참조
+
+:+1: :sparkiles: :tada: :octocat:
