@@ -23,3 +23,15 @@ wow님께서 말씀하시길:
 > 호드는 얼라하기 나름
 
 > 시간은 금이라구 친구
+
+\* asterisk \\ backslash
+
+\( \)parenthesis \` backtick 
+
+\# hashmark \+ plus \- minus
+
+\_ underscore \{ \} culry braces
+
+\. dot \[ \] square brackets
+
+\! exclamation mark
