@@ -1,0 +1,28 @@
+git을 배우기 위해서는 조금 시간의 투자가 필요한데, 많은 훌륭한 개발자 분들이 정리한 좋은 문서를 공개합니다.
+
+## 성격 급한 분들을 위한 핵심 정리, 이건 꼭 보자
+1. git tutorial: http://rogerdudler.github.io/git-guide/index.ko.html
+2. commit과 push의 개념잡기 http://www.slideshare.net/ibare/dvcs-git
+3. git 15분만에 배우는 실습: https://try.github.io/levels/1/challenges/1
+4. 브랜치 rebase등을 배우는 실습, **초강추** : http://pcottle.github.io/learnGitBranching/
+
+<hr>
+
+### 왕초보 레벨
+1. git tutorial: http://rogerdudler.github.io/git-guide/index.ko.html
+2. commit과 push의 개념잡기 http://www.slideshare.net/ibare/dvcs-git
+
+### 조금 익숙해 졌을 때
+1. git 의 개념 정리: https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow
+
+### 직접 해보는 실습
+1. git 15분만에 배우는 실습: https://try.github.io/levels/1/challenges/1
+2. 브랜치 rebase등을 배우는 실습, **초강추** : http://pcottle.github.io/learnGitBranching/
+
+### 동영상 강의
+1. 생활 코딩 git 강좌: http://opentutorials.org/course/1492
+
+### 무료 이북
+1. progit: 공짜책, 거기다 한글! http://dogfeet.github.io/articles/2012/progit.html
+
+[[https://octodex.github.com/images/adventure-cat.png| height=200px]]
