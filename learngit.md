@@ -25,4 +25,10 @@ git을 배우기 위해서는 조금 시간의 투자가 필요한데, 많은 �
 ### 무료 이북
 1. progit: 공짜책, 거기다 한글! http://dogfeet.github.io/articles/2012/progit.html
 
+
+### 추천하는 git gui
+* mac, 윈도우 모두에서 사용할 수 있는 gui: http://www.sourcetreeapp.com
+    * 그런데 전 터미널 씁니다.
+
+
 [[https://octodex.github.com/images/adventure-cat.png| height=200px]]
