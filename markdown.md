@@ -15,7 +15,7 @@
   2. Item 2-2
 
 ### 이미지
-[[ https://octodex.github.com/images/megacat-2.png| height=100px | height= 100px]]
+[[ https://octodex.github.com/images/megacat-2.png| height= 100px]]
 
 ### 링크
 https://www.github.com
