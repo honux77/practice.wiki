@@ -24,7 +24,7 @@ $ git mergetool
 ```
 :wqa! 
 ```
-### orig파일 삭제하기
+### orig파일 삭제하기 (이 과정은 안 해도 됩니다.)
 ```
 $ rm *.orig
 ```
