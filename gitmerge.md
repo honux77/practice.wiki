@@ -1,4 +1,4 @@
-# vim을 이용해 git의 conflict를 해결하는 방법
+# vim을 이용해 git의 conflict를 해결하기
 ### 환경설정
 ``` bash
 git config --global diff.tool vimdiff
