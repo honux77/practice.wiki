@@ -1,5 +1,5 @@
 ### 환경설정
-```bash
+``` bash
 git config --global diff.tool vimdiff
 git config --global merge.tool vimdiff
 git config --global difftool.prompt false
@@ -7,17 +7,24 @@ git config --global alias.d difftool
 ```
 
 ### conflict가 발생했을 때
+``` bash
 $ git mergetool
-
+```
 ### vimdiff 화면에서 merge하기
+```
 \# 아래쪽 창이 최종결과물
-ctrl W + hjkl: 창간 이동
+\# ctrl W + hjkl: 창간 이동
 :diffget LO  #local 선택
 :diffget RE  #remote 선택
 :diffget BA #base 선택
-
+```
 ### 저장하고 종료하고
+```
 :wqa! 
-
+```
 ### orig파일 삭제하기
+```
 $ rm *.orig
+```
+
+### 커밋하기
