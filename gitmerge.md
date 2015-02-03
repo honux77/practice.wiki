@@ -9,6 +9,7 @@ git config --global alias.d difftool
 
 ### conflict가 발생했을 때
 ``` bash
+$ git status 
 $ git mergetool
 ```
 ### vimdiff 화면에서 merge하기
