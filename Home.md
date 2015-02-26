@@ -6,3 +6,5 @@
 [git을 배워 봅시다.](learngit)
 
 [vimdiff를 이용한 conflict 해결하기](gitmerge)
+
+[kdiff3를 이용해서 conflict 해결하기](kdiff3)
