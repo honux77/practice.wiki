@@ -1,4 +1,9 @@
 ### 헤더 
+```
+# This is a h1 tag
+## This is a h2 tag
+###### This is a h6 tag
+```
 # This is a h1 tag
 ## This is a h2 tag
 ###### This is a h6 tag
@@ -18,6 +23,11 @@
 [[ https://octodex.github.com/images/megacat-2.png| height= 100px]]
 
 ### 링크
+```
+https://www.github.com
+
+[github](https://www.github.com)
+```
 https://www.github.com
 
 [github](https://www.github.com)
