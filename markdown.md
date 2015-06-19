@@ -100,15 +100,13 @@ wow님께서 말씀하시길:
 
 
 ### 코드 블록
-\`\`\`javascript
-var test = function() {
-  console.log("hello, javascript");
-}
-\`\`\`
+
 ```javascript
+//start with ```javascript
 var test = function() {
   console.log("hello, javascript");
 }
+//end with ```
 ```
 
 ### 테이블
