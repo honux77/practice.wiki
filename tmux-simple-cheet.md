@@ -1,4 +1,4 @@
-# tmux shortcuts & cheatsheet
+# tmux 최소 명령셋
 ## 기본 명령
 
 1. tmux 시작:
