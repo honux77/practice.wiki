@@ -1,7 +1,7 @@
 ### 여기는 여러가지 분야의 팁들을 모아놓은 곳입니다.
 [ubuntu](우분투 팁)
 
-[CeotOS7](CentOS7-TIP)
+[CentOS7](CentOS7 팁)
 
 
 [github markdown](markdown)
