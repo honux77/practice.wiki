@@ -17,5 +17,6 @@ vi authorized_keys
 ![](https://cloud.githubusercontent.com/assets/2168702/9939632/4132d7e2-5da6-11e5-8fe6-a6a573654edb.PNG)
 7. putty 접속을 종료하고 다시 실행한다.
 8. connection-ssh-Auth-Private key file - Browse 버튼을 클릭해서 3번에서 생성한 ppk 파일을 저장한다.
+![](https://cloud.githubusercontent.com/assets/2168702/9939760/ebf6e3b2-5da6-11e5-9ee1-72ebc23b5cde.PNG)
 9. 패스워드를 입력하지 않고 접속이 되는지 확인한다.
 * ppk 파일이 접속을 위한 key 파일이므로 잘 보관해야 한다. 절대 클라우드 저장소에 업로드해서는 안 된다. 
