@@ -22,7 +22,7 @@ vi authorized_keys
 
 * putty 접속을 종료하고 다시 실행한다.
 
-* connection-ssh-Auth-Private key file - Browse 버튼을 클릭해서 3번에서 생성한 ppk 파일을 저장한다.
+* connection - SSH - Auth- Private key file - Browse 버튼을 클릭해서 3번에서 생성한 ppk 파일을 선택한다.
 
 ![](https://cloud.githubusercontent.com/assets/2168702/9939760/ebf6e3b2-5da6-11e5-9ee1-72ebc23b5cde.PNG)
 
