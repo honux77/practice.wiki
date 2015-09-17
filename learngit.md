@@ -1,4 +1,4 @@
-git을 잘 사용하기 위해서는 시간의 투자가 필요합니다. 많은 훌륭한 개발자 분들이 정리한 좋은 문서를 공개합니다.
+훌륭한 개발자 분들이 정리한 좋은 git 자료들을 공개합니다.
 
 ## [강력추천] 누구나 쉽게 배울 수 있는 git
 http://backlogtool.com/git-guide/kr/intro/intro1_1.html
