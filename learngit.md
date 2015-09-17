@@ -1,14 +1,17 @@
 git을 잘 사용하기 위해서는 시간의 투자가 필요합니다. 많은 훌륭한 개발자 분들이 정리한 좋은 문서를 공개합니다.
 
-## 강추, 누구나 쉽게 배울 수 있는 git
-최근에 나온 자료인데 정말 쉽게 잘 정리해 놓았습니다. http://backlogtool.com/git-guide/kr/intro/intro1_1.html
+## [강력추천] 누구나 쉽게 배울 수 있는 git
+http://backlogtool.com/git-guide/kr/intro/intro1_1.html
+
+최근에 나온 자료인데 정말 쉽게 잘 정리해 놓았습니다. 
 
 ## 성격 급한 분들을 위한 핵심 정리, 이건 꼭 보자
 1. git tutorial: http://rogerdudler.github.io/git-guide/index.ko.html
 2. commit과 push의 개념잡기 http://www.slideshare.net/ibare/dvcs-git
 3. git 15분만에 배우는 실습: https://try.github.io/levels/1/challenges/1
-4. 브랜치 rebase등을 배우는 실습, **초강추** : http://pcottle.github.io/learnGitBranching/
+4. 브랜치 rebase등을 배우는 실습, **추천** : http://pcottle.github.io/learnGitBranching/
 
+<hr>
 ### 왕초보 레벨
 1. git tutorial: http://rogerdudler.github.io/git-guide/index.ko.html
 2. commit과 push의 개념잡기 http://www.slideshare.net/ibare/dvcs-git
