@@ -1,4 +1,4 @@
-### mongodb 링크
+### mongodb 가이드
 * 우분투 리눅스에서 설치하기: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
 ```bash
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
@@ -48,16 +48,14 @@ db.createUser(
             { role: "readWrite", db: "webdb" },
         ]
   }
-)
- 
+) 
 ```
 * 외부 접속 허용 및 접속시 인증 활성화
     * /etc/mongod.conf 편집하여 bind_ip 앞에 #을 추가 주석처리한다.
+    * auth=true앞의 #을 제거하여 인증을 활성화한다.
 ```
 # bind_ip = 127.0.0.1
-```
-    * auth=true 앞의 #을 제거한다.
-```
+...
 auth=true
 ```
 
