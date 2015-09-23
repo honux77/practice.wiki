@@ -15,13 +15,15 @@ http://backlogtool.com/git-guide/kr/intro/intro1_1.html
 ### 왕초보 레벨
 1. git tutorial: http://rogerdudler.github.io/git-guide/index.ko.html
 2. commit과 push의 개념잡기 http://www.slideshare.net/ibare/dvcs-git
+3. [강력추천] 누구나 배우는 git: http://backlogtool.com/git-guide/kr/intro/intro1_1.html
 
 ### 조금 익숙해 졌을 때
 1. git 의 개념 정리: https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow
+* 참고: 1번 문서의 전체 링크: https://www.atlassian.com/git/tutorials
 
 ### 직접 해보는 실습
 1. git 15분만에 배우는 실습: https://try.github.io/levels/1/challenges/1
-2. 브랜치 rebase등을 배우는 실습, **초강추** : http://pcottle.github.io/learnGitBranching/
+2. 브랜치 rebase등을 배우는 실습, **추천** : http://pcottle.github.io/learnGitBranching/
 
 ### 동영상 강의
 1. 생활 코딩 git 강좌: http://opentutorials.org/course/1492
