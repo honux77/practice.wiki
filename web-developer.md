@@ -39,47 +39,47 @@
 ### 3. 처음에 배워야 하는 것들
 
 1. 맥 / 리눅스 사용법: 개발자 커뮤니티에 초보 개발자들이 가끔 떡밥으로 ‘맥을 사용하면 개발이 잘 되나요?’ 라는 글을 던지고 싸움이 일어납니다. 답은 yes입니다. 맥에서 맥os를 사용하는 것 자체가 개발자에게 도움이 됩니다. 더불어 리눅스를 배워야 합니다.  예쁜 맥을 사서 부트캠프 + 윈도우를 사용하는 건 자제 좀 부탁드립니다. 
+
 2. 다양한 프로그래밍 언어: 쉽고 재미있는 프로그래밍 언어를 배우는 것을 추천합니다. 개인적으로 파이썬을 선호하는데, 처엄에는 웹 개발자라면 자바스크립트와 레일즈, 모바일 개발자라면 파이썬을 배우면 좋을 것 같습니다. 나중에 실력이 조금 붙으면 반드시 C 언어와 포인터에 대해 배우길 권합니다. 그리고 모바일 개발자라면 ObjectiveC도 공부하세요. 마지막으로 내공이 쌓이면 함수형 프로그래밍 언어(Scala, Haskell, Rust 등)을 배우는 게 좋겠습니다.
-* 웹 개발자를 위한 권장언어: HTML, CSS, javascript (필수), 루비 온 레일즈, python, java, bash
 
-2. 내 전문분야에 대한 방향성을 결정하자: 웹 개발자라 하더라도 전문 분야는 앞서 본 것처럼 백엔드 개발자와 프론트엔드 개발자로 나뉘게 됩니다. 사물의 내면이나 돌아가는 원리를 생각해 보는 걸 좋아한다면 백엔드 개발자가 되는 걸 권장합니다. 디자인 감각이 있고 꾸미는 걸 좋아하고 반복작업도 질리지 않고 잘 할 수 있다면 프론트엔드 쪽일 가능성이 높습니다. 프론트엔드 분야는 jquery, v8등의 등장과 더불어 비교적 최근에 고도화가 되었습니다. 앞으로 더 많은 수요가 필요할 것으로 예상됩니다.
+    * 웹 개발자를 위한 권장언어: HTML, CSS, javascript (필수), 루비 온 레일즈, python, java, bash
 
-3. 처음에는 프론트와 백엔드 모두를 배워야 한다: 백엔드 개발자는 자바, 프론트 엔드 개발자는 HTML/ CSS/ Javascript가 핵심 역량이 됩니다. 그러나 처음에는 둘 모두 알아야 합니다. 가장 널리 사용되는 백엔드 언어는 자바와 스프링 프레임워크이지만 초반에는 레일즈를 권하고 싶습니다. 꼭 두 분야의 기초 정도는 함께 공부하기를 권합니다. 그리고 Java와 Javascript는 전혀 다른 언어입니다. 공부의 순서는 (1) HTML (2) CSS (3) Javascript (4) 레일즈 순으로 공부하시고 이후에 자유롭게 본인이 좋아하는 언어를 선택하시면 되겠습니다.
+3. 내 전문분야에 대한 방향성을 결정하자: 웹 개발자라 하더라도 전문 분야는 앞서 본 것처럼 백엔드 개발자와 프론트엔드 개발자로 나뉘게 됩니다. 사물의 내면이나 돌아가는 원리를 생각해 보는 걸 좋아한다면 백엔드 개발자가 되는 걸 권장합니다. 디자인 감각이 있고 꾸미는 걸 좋아하고 반복작업도 질리지 않고 잘 할 수 있다면 프론트엔드 쪽일 가능성이 높습니다. 프론트엔드 분야는 jquery, v8등의 등장과 더불어 비교적 최근에 고도화가 되었습니다. 앞으로 더 많은 수요가 필요할 것으로 예상됩니다.
+
+4. 처음에는 프론트와 백엔드 모두를 배워야 한다: 백엔드 개발자는 자바, 프론트 엔드 개발자는 HTML/ CSS/ Javascript가 핵심 역량이 됩니다. 그러나 처음에는 둘 모두 알아야 합니다. 가장 널리 사용되는 백엔드 언어는 자바와 스프링 프레임워크이지만 초반에는 레일즈를 권하고 싶습니다. 꼭 두 분야의 기초 정도는 함께 공부하기를 권합니다. 그리고 Java와 Javascript는 전혀 다른 언어입니다. 공부의 순서는 (1) HTML (2) CSS (3) Javascript (4) 레일즈 순으로 공부하시고 이후에 자유롭게 본인이 좋아하는 언어를 선택하시면 되겠습니다.
 
 ### 4. 일단 시작해 보자
 
 여기에 나와 있는 실습들은 상당 부분 내용이 중복됩니다. 하지만 코딩이라는 우리에게 필요한 작업은 머리와 손이 함께 배우는 부분이 많습니다. 반복이 매우 중요하기 때문에 아는 거 또 나왔네? 라고 넘어가지 말고 반복해서 학습을 하길 권합니다. 
 
 1. 제일 먼저 해볼만한 것: 1시간 정도 투자해서 code.org 의 hour of code로 놀아 봅시다. 안나 + 엘사가 재밌는 것 같아요.  컴퓨터에서 중요한 기초 개념인 순차 + 반복 + 조건문의 개념을 배우시기 바랍니다.
+
 > 프로그래머는 바보같은 일을 하는 천재적인 사람이다. 컴퓨터는 위대한 일을 하는 바보같은 기계이다. 이 둘은 그래서 찰떡궁합!
 > 출처는 기억이 안 나네요. 
 - 링크: http://code.org/learn
 
 2. 하버드의 CS50 수업: 기사에 따르면 유명한 정의란 무엇인가보다 인기가 많은 수업이었다고 합니다. 개념을 조금 확실하게 하기 위해 추천합니다.
-- 링크: https://cs50.harvard.edu/
+    * 링크: https://cs50.harvard.edu/
 
 3. 칸 아카데미의 컴퓨터 교육: 자바스크립트의 감을 잡게 해 줍니다. 참고로 이 페이지는 자바스크립트 분야의 세계 최고의 대가 중 한 분인 John Resig 님이 만들었습니다. John Resig 님은 유명한 JQuery도 만들었습니다. 
 https://www.khanacademy.org/computing/computer-programming
 
 4. HTML / CSS / Javascript (JQuery) 배우기
 다양한 책들과 웹사이트를 통해 위 언어에 익숙해지시기 바랍니다. 책도 좋지만 먼저 웹사이트를 통해 공부하는 것도 좋습니다.
-- codecademy (https://www.codecademy.com/learn): HTML / CSS/ JS / JQuery 등에 대해 직접 실습을 하실 수 있습니다. 
-- w3schhols (http://www.w3schools.com/): 위 사이트와 병행으로 연습하면 좋습니다.
+    - codecademy (https://www.codecademy.com/learn): HTML / CSS/ JS / JQuery 등에 대해 직접 실습을 하실 수 있습니다. 
+    - w3schools (http://www.w3schools.com/): 위 사이트와 병행으로 연습하면 좋습니다.
 
-- 아주 쉬운 교재: fancy의 김태곤님이 번역하신 Javascript for Kids를 추천합니다.
-    - yes24 링크: http://www.yes24.com/24/goods/20156001?scode=032&OzSrank=13
-    - amazon 링크: http://www.amazon.com/JavaScript-Kids-Playful-Introduction-Programming-ebook/dp/B00QL616QE/ref=sr_1_1?ie=UTF8&qid=1443057339&sr=8-1&keywords=javascript+nick 
-
-- 초급 교재: http://www.yes24.com/24/goods/17255377?scode=032&OzSrank=10 
-- 바이블 (책꽂이 소장용): http://www.yes24.com/24/goods/8858182?scode=032&OzSrank=12
+    - 아주 쉬운 교재: fancy의 김태곤님이 번역하신 Javascript for Kids를 추천합니다. (http://www.yes24.com/24/goods/20156001?scode=032&OzSrank=13)
+    - 초급 교재: http://www.yes24.com/24/goods/17255377?scode=032&OzSrank=10 
+    - 바이블 (책꽂이 소장용): http://www.yes24.com/24/goods/8858182?scode=032&OzSrank=12
 
 5. (옵션): 파이썬 공부하기: 파이썬은 재밌는 언어입니다. 한번쯤 취미로 배워볼만 하지요.
-- 왕초보 파이썬: https://wikidocs.net/book/2 
-- 파이썬 포 키드: http://nostarch.com/download/PythonForKidsSolutions.pdf 
-- THINK PYTHON: http://www.flowdas.com/thinkpython/ 
+    - 왕초보 파이썬: https://wikidocs.net/book/2 
+    - 파이썬 포 키드: http://nostarch.com/download/PythonForKidsSolutions.pdf 
+    - THINK PYTHON: http://www.flowdas.com/thinkpython/ 
 
 6.생활코딩의 작심 40시간 라이브: 개인적으로 존경하는 이고잉님이 만든 강의입니다. 전체 개발의 흐름에 대해 느껴보시기 바랍니다.
-- 링크: https://opentutorials.org/course/1688
+    - 링크: https://opentutorials.org/course/1688
 
 ### 5. 조금 더 깊게
 
@@ -88,27 +88,27 @@ https://www.khanacademy.org/computing/computer-programming
 * 협업하는 방법: 개발자에게 가장 중요한 자질 0번은 협업하는 자세입니다. 물론 동의하지 않는 천재 개발자들도 많으시지만, 저는 협업할 수 있는 열린 마인드가 가장 중요하다고 생각합니다. 술 한 잔 사주고 내가 일주일 끙끙될 걸 하루만에 해결하기도 합니다. 에자일 방법론과 스크럼, 칸반 등에 대한 좋은 책들을 한 번 읽어 보시기 바랍니다. 
 
 * 유닉스 콘솔 명령어 (bash) 배우기: 리눅스/ 유닉스의 터미널 명령에 대해 배우시기 바랍니다. 
-- 추천서적: http://www.yes24.com/24/goods/3538385?scode=032&OzSrank=1 
+    - 추천서적: http://www.yes24.com/24/goods/3538385?scode=032&OzSrank=1 
 
 * git 의 원리와 사용법: 협업과 소스코드의 버전관리를 위해 최근에는 git의 사용이 필수적입니다. 다음 문서를 참고하시기 바랍니다. 
-- 자세한 링크: https://github.com/honux77/practice/wiki/learngit
-- 이고잉님 git 강의: http://opentutorials.org/course/1492  
+    - 자세한 링크: https://github.com/honux77/practice/wiki/learngit
+    - 이고잉님 git 강의: http://opentutorials.org/course/1492  
 
 * github 배우기: 지금 여러분이 보고 있는 github 사이트의 사용법에 대해서도 익숙해 지시기 바랍니다. 
 markdown, 이슈 등록, fork와 pull request, 다른 프로젝트 검색, 별 주기, static 웹 페이지 만들기 
 
 *  백엔드: 레일즈 배우기
-<<양지웅 또는 정창훈 이사님께 도움을 요청하자>>
+<<양지웅 또는 창훈님께 도움을 요청하자>>
 
 * 백엔드: 자바 기초 배우기 
-객체 지향 프로그래밍, 파일 IO, 멀티 스레드의 개념을 꼭 배우시길 바랍니다. 
-유닛 테스트를 꼭 잘 배우시구요. 로그 라이브러리 사용법도 알아야 합니다. 
-자료 구조 중 list, map의 용도와 사용법, 그리고 하위 클래스들의 사용법은 필수입니다. 
-가능하다면 TDD를 해 보시고, 좋은지 나쁜지는 스스로 판단하시기 바랍니다. 
-이클립스(혹은 inteliJ)와 같은 IDE 사용법, 그리고 maven과 gradle의 기초에 대해서도 배워야 합니다. 
+    - 객체 지향 프로그래밍, 파일 IO, 멀티 스레드의 개념을 꼭 배우시길 바랍니다. 
+    - 유닛 테스트를 꼭 잘 배우시구요. 로그 라이브러리 사용법도 알아야 합니다. 
+    - 자료 구조 중 list, map의 용도와 사용법, 그리고 하위 클래스들의 사용법은 필수입니다. 
+    - 가능하다면 TDD를 해 보시고, 좋은지 나쁜지는 스스로 판단하시기 바랍니다. 
+    - 이클립스(혹은 inteliJ)와 같은 IDE 사용법, 그리고 maven과 gradle의 기초에 대해서도 배워야 합니다. 
 
 * 프론트엔드 분야: Javascript, HTML, CSS, JQuery, Angular.JS, React.JS 등의 지식을 습득합니다.
-box model의 이해, 프론트 엔드 개발 도구들, 기타 등
+    - box model의 이해, 프론트 엔드 개발 도구들, 기타 등
 
 * 데이터베이스 기초: 관계형 데이터베이스, NoSQL(mongdb), 웹 서버와 데이터베이스의 연동에 대해 공부합니다.
 
@@ -121,6 +121,7 @@ box model의 이해, 프론트 엔드 개발 도구들, 기타 등
 ### 웹 개발자 초보 탈출!
 
 초보를 탈출하고 나서 여러분들에게 도움이 될 만한 것들을 나열해 보았습니다.
+
 * 레일즈 심도있게 공부해보기 (그루비, 플라스크, Node.JS도 무난)
 * 디자인 패턴 (head first desgin pattern이 좋다고 합니다.)
 * effective Java 읽어 보기
