@@ -9,7 +9,7 @@ LDA #$08
 STA $0202
 ```
 
-* 애플의 인스트럭션은 주로 2 또는 3 바이트로 되어 있다. 코드를 실행하면 프로그램 카운터가 2/3씩 증가한다. 앞의 영어를 mnemonic (미모닉), 뒤의 숫자를 operand (오퍼랜드) 라고 부른다.
+* 애플의 인스트럭션은 주로 1~3 바이트로 되어 있다.따라서 코드를 실행하면 프로그램 카운터가 1/2/3씩 증가한다. 앞의 영어를 mnemonic (미모닉), 뒤의 숫자를 operand (오퍼랜드) 라고 부른다. 프로그램 카운터를 모른다면 뒤의 설명 참고
 
 * \#은 숫자상수를 뜻하는 기호이며 $는 16진수를 나타내튼 기호이다. #$08은 16진수 상수 0x08을 나타낸다. #이 없는 숫자는 메모리 주소를 나타낸다. 
 
@@ -23,3 +23,42 @@ STA $0202
 * Y 레지스터: Y 인덱스 레지스터. X레지스터와 유사하지만 추가기능이 없다.
 * CPU STATUS 레지스터: CPU의 상태를 나타내는 레지스터 
 * 자세한 내용은 http://www.obelisk.me.uk/6502/registers.html 참조
+
+## 인스트럭션 예제
+
+* 6502 인스트럭션은 작은 기능의 집합이다. 아주 작은 함수라고 생각하면 이해가 쉬울 듯.
+* 인스트럭션은 0개 또는 1개의 인자(오퍼랜드)를 갖는다. 
+
+```
+LDA #$c0  ;Load the hex value $c0 into the A register
+TAX       ;Transfer the value in the A register to X
+INX       ;Increment the value in the X register
+ADC #$c4  ;Add the hex value $c4 to the A register
+BRK       ;Break - we're done
+```
+
+* 위 코드를 실행하면 A 레지스터에 0xC0 + 0xC4 = 0x184 가 아닌 84만 저장된다. (Why?) 그리고 CPU Status 레지스터의 마지막 비트에는 1이 세팅된다. 
+```
+NV-BDIZC
+10110001
+```
+
+```
+LDA #$80
+STA $01
+ADC $01
+```
+* ADC 는 덧셈 명령이다. ADC #$01 은 A 레지스터에 1을 더하라는 명령이며 ADC $01은 메모리 1번지에 저장된 값을 A 레지스터에 더하라는 명령이다. 따라서 위 코드 실행화 A 레지스터에는 00이 저장된다. (0x80 + 0x80 = 0x0100) 
+
+## 인스트럭션
+```
+LDA #$01 ;a레지스터에 1값을 로드함
+STA $01 ;메모리의 1번지에 A 레지스터의 값을 저장함
+ADC #$0F ;A레지스터에 0F 값을 더함 (ADD WITH CARRY)
+SBC #$0F ;A레지스터에 0F 값을 뺌 (SUB WITH CARRY)
+TAX ;A레지스터의 값을 X 레지스터로
+TXA ;자매품 1
+TAY ;자매품 2 
+TYA ;자매품 3
+INX ;X레지스터의 값을 1 증가
+```
