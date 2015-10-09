@@ -16,3 +16,4 @@
 
 # 에뮬레이터
 1. apple 2e 에뮬레이터: https://github.com/AppleWin/AppleWin
+2. 멀린 어셈블러: https://goo.gl/OvWqM0
