@@ -18,5 +18,7 @@
 
 [mongodb 링크모음](mongodb)
 
+[apple2 프로그래밍](appleii)
+
 ### 부록
 [웹 개발자가 되는 방법](web-developer)
