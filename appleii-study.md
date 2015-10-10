@@ -74,12 +74,21 @@ DECREMENT:
   DEX
   STX $0200
   CPX #$03
-  BNE DECREMENT
+  BNE decrement
   STX $0201
   BRK
 ```
 
-* DECREMENT는 라벨로 코드 점프의 분기점으로 사용된다. 
+* decrement는 라벨로 -첫번째 스페이스에 사용한 단어는 라벨로 간주된다 - 코드 점프의 분기점으로 사용된다. 
 * CPX는 COMPARE X의 의미로 X레지스터의 값을 주어진 값과 비교하여 값이 같을 경우 CPU STATUS의 Z플래그를 1로 만든다.
 * 위 코드는 X에 8을 저장후 1씩 감소하면서 메모리의 0200번지에 해당 값을 기록
 * X 레지스터 값이 3이 되면 해당 값을 0201 번지에 기록후 프로그램 종료
+
+### 브랜치 관련 인스트럭션
+```
+CPX $#08 ;X레지스터와 상수 8의 크기 비교, 같을 경우 Z=1, 클 경우 C=1, 작을 경우 N=1이 각각 세팅된다.
+BNE label ;Branch Not Equal 비교한 값이 같지 않을 경우 (Z플래그가 0일 경우) 지정된 라벨로 점프
+BEQ label ;Branch EQual 비교한 값이 같을 경우 지정된 라벨로 점프
+BCC label ;Branch on Carry Clear CPU Status의 캐리 플래그가 0일 경우 점프
+BCS label ;캐리플래그가 1일 경우 점프
+```
