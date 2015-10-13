@@ -34,6 +34,3 @@ http://backlogtool.com/git-guide/kr/intro/intro1_1.html
 
 ### 추천하는 git gui
 * mac, 윈도우 모두에서 사용할 수 있는 gui: http://www.sourcetreeapp.com
-    * 그런데 전 터미널 씁니다.
-
-<img src="https://octodex.github.com/images/adventure-cat.png" align="center" height="200px"/>
