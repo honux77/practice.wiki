@@ -100,3 +100,5 @@ BEQ label ;Branch EQual 비교한 값이 같을 경우 지정된 라벨로 점�
 BCC label ;Branch on Carry Clear CPU Status의 캐리 플래그가 0일 경우 점프
 BCS label ;캐리플래그가 1일 경우 점프
 ```
+
+## day 3
