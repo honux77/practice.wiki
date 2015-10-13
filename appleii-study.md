@@ -1,4 +1,9 @@
-# 예제 코드 실습 
+# 예제 코드 실습 사이트 
+1. easy6502: https://skilldrick.github.io/easy6502/simulator.html
+
+# 윈본 문서 
+1. easy6502 by skilldrick: https://skilldrick.github.io/easy6502/
+
 # day1
 ## 예제 코드
 ```
