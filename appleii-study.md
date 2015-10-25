@@ -100,7 +100,8 @@ DECREMENT:
 
 ### 브랜치 관련 인스트럭션
 ```
-CPX $#08 ;X레지스터와 상수 8의 크기 비교, 같을 경우 Z=1, 클 경우 C=1, 작을 경우 N=1이 각각 세팅된다.
+CMP #$FF ;ACC와 상수FF의 값 비교 
+CPX #$08 ;X레지스터와 상수 8의 크기 비교, 같을 경우 Z=1, 클 경우 C=1, 작을 경우 N=1이 각각 세팅된다.
 BNE label ;Branch Not Equal 비교한 값이 같지 않을 경우 (Z플래그가 0일 경우) 지정된 라벨로 점프
 BEQ label ;Branch EQual 비교한 값이 같을 경우 지정된 라벨로 점프
 BCC label ;Branch on Carry Clear CPU Status의 캐리 플래그가 0일 경우 점프
