@@ -4,6 +4,9 @@
 # 윈본 문서 
 1. easy6502 by skilldrick: https://skilldrick.github.io/easy6502/
 
+# 레퍼런스
+1. http://www.6502.org/tutorials/6502opcodes.html
+
 # Day 1
 ## Introduction 
 ```
