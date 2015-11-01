@@ -1,4 +1,5 @@
 ### mongodb 가이드
+* Amazon 리눅스에 설치하기: https://docs.mongodb.org/manual/tutorial/install-mongodb-on-amazon/
 * 우분투 리눅스에서 설치하기: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
 ```bash
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
