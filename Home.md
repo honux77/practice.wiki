@@ -20,5 +20,8 @@
 
 [apple2 프로그래밍](appleii)
 
+
+[git에서 위험한 파일 히스토리에서 영구적으로 삭제하기](git-remove-sensitive-file-from-history)
+
 ### 부록
 [웹 개발자가 되는 방법](web-developer)
