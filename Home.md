@@ -1,12 +1,9 @@
 ## TIPS for IT and Developers 
 여기는 여러가지 분야의 팁들을 모아놓은 곳입니다.
 
+[Let's Encrypt]
+
 [리눅스 공통 팁](linux tip)
-
-[ubuntu 팁](ubuntu-tip)
-
-[CentOS7 팁](centOS7-tip)
-
 
 [github markdown](markdown)
 
