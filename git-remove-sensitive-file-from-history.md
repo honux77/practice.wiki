@@ -1,5 +1,5 @@
 git에서 실수로 업로드한 파일 히스토리에서 지우기
-```
+```bash
 # create and check out a temporary branch at the location of the bad merge
 git checkout -b tmpfix <sha1-of-merge>
 
