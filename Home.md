@@ -3,11 +3,17 @@
 
 ## Programming
 ### Python
-[[파이썬-개발환경-세팅하기]]
+[[파이썬 개발환경 세팅하기]]
 
+[[virtualenv 단독사용]]
+
+## Linux 
+[리눅스 공통 팁](linux tip)
+
+## Cloud & Server && Infra
 [[Let's Encrypt]]
 
-[리눅스 공통 팁](linux tip)
+
 
 [github markdown](markdown)
 
