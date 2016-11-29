@@ -84,3 +84,4 @@ vi ~/.gitignore
 
 ## Refer
 [pyenv + virtualenv + autoenv 를 통한 Python 개발 환경 구축하기 by @dobestan](https://dobest.io/how-to-set-python-dev-env/)
+[Jay Jin TIL](https://github.com/milooy/TIL/blob/master/python/python-set-environments.md)
