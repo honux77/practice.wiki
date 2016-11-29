@@ -3,7 +3,7 @@
 
 ## Programming
 ### Python
-[[virtualenv 사용하기]]
+[[파이썬-개발환경-세팅하기]]
 
 [[Let's Encrypt]]
 
