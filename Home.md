@@ -5,7 +5,7 @@
 ### Python
 [[파이썬 개발환경 세팅하기]]
 
-[[virtualenv 단독사용]]
+[[virtualenv only]]
 
 ## Linux 
 [리눅스 공통 팁](linux tip)
