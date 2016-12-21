@@ -2,6 +2,9 @@
 
 ## git 
 * https://backlogtool.com/git-guide/kr/
+* https://try.github.io/levels/1/challenges/1 
+* http://learngitbranching.js.org/ 
+* https://github.com/progit/progit2-ko 
 
 ## Linux
 * https://linuxjourney.com/
