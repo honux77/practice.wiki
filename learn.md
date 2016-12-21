@@ -13,6 +13,10 @@
 
 ## Web Development
 * http://www.likelion.net/
+* https://tutorial.djangogirls.org/ko/ 
+
+## Hybrid App Development 
+* https://ccoenraets.github.io/ionic-tutorial/  
 
 ## Programming Tutorials 
 * http://tryhelloworld.co.kr/
