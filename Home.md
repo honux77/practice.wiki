@@ -17,8 +17,6 @@
 
 [github markdown](markdown)
 
-[git을 배워 봅시다.](learngit)
-
 [kdiff3를 이용해서 conflict 해결하기](kdiff3)
 
 [git에서 위험한 파일 히스토리에서 영구적으로 삭제하기](git-remove-sensitive-file-from-history)
