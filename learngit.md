@@ -6,7 +6,6 @@
 
 ## 추가 학습자료
 * https://ko.atlassian.com/git/ 
-* 
 
 ## 실습자료 
 * https://try.github.io/levels/1/challenges/1 
