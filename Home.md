@@ -13,13 +13,17 @@
 ## Cloud & Server && Infra
 [[Let's Encrypt]]
 
-
+## Git and Github
 
 [github markdown](markdown)
 
 [git을 배워 봅시다.](learngit)
 
 [kdiff3를 이용해서 conflict 해결하기](kdiff3)
+
+[git에서 위험한 파일 히스토리에서 영구적으로 삭제하기](git-remove-sensitive-file-from-history)
+
+## Other
 
 [intelliJ에서 스프링 프로젝트 시작하기](intelli-spring)
 
@@ -29,8 +33,7 @@
 
 [apple2 프로그래밍](appleii)
 
-
-[git에서 위험한 파일 히스토리에서 영구적으로 삭제하기](git-remove-sensitive-file-from-history)
+[마크다운 프레젠테이션 도구](https://gist.github.com/honux77/ac767c94d41575d0a920b55690e78537)
 
 ### 부록
 [여러 학습 사이트들](learn)
