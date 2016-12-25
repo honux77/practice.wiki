@@ -16,7 +16,8 @@
 ## Git and Github
 
 [github markdown](markdown)
-[octocat의 .gitignore example)(https://gist.github.com/octocat/9257657)
+
+[octocat의 .gitignore example](https://gist.github.com/octocat/9257657)
 
 [kdiff3를 이용해서 conflict 해결하기](kdiff3)
 
