@@ -25,6 +25,8 @@
 
 ## Other
 
+[mysql 한글 깨짐 수정](mysql-ko-utf8)
+
 [intelliJ에서 스프링 프로젝트 시작하기](intelli-spring)
 
 [tmux 치트시트](tmux-simple-cheet)
