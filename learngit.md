@@ -12,10 +12,10 @@
 * http://pcottle.github.io/learnGitBranching/
 
 ## 동영상 강의
-1. 생활 코딩 git 강좌: http://opentutorials.org/course/1492
+* 생활 코딩 git 강좌: http://opentutorials.org/course/1492
 
 ## 무료 이북
-1. progit: 공짜책, 거기다 한글! https://git-scm.com/book/ko/v2 
+* progit: 공짜책, 거기다 한글! https://git-scm.com/book/ko/v2 
 
 ## 추천하는 git gui
 * mac, 윈도우 모두에서 사용할 수 있는 gui: http://www.sourcetreeapp.com
