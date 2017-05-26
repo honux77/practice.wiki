@@ -7,6 +7,8 @@
 
 [[virtualenv only]]
 
+[파이썬 포맷 스트링](https://pyformat.info/)
+
 ### Java
 [[mac-eclipse-단축키]]
 
