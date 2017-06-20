@@ -1,6 +1,7 @@
 ## 소스 편집
 
-자동 import: `shift` + `command` + `m`
+자동 import: `command` + `shift` + `m`
+자동 들여쓰기: `command` + `shift` + `f`
 
 ## 실행
 마지막 실행: `command` + `f11` 
