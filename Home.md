@@ -12,9 +12,12 @@
 ### Java
 [[mac-eclipse-단축키]]
 
-## Linux 
+---
+## Linux anc Mac
 [리눅스 공통 팁](linux tip)
+[맥 단축키 모음)(MAC-단축키)
 
+---
 ## Cloud & Server && Infra
 [[Let's Encrypt]]
 
