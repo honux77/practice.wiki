@@ -10,13 +10,13 @@
 [파이썬 포맷 스트링](https://pyformat.info/)
 
 ### Java
-[[mac-eclipse-단축키]]
+[[mac eclipse 단축키]]
 
 ---
 ## Linux anc Mac
 [[linux tip]]
 
-[[맥 단축키]]
+[[MAC 단축키]]
 
 ---
 ## Cloud & Server && Infra
