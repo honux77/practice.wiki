@@ -13,9 +13,13 @@
 [[mac eclipse 단축키]]
 
 ---
-## Linux anc Mac
+
+## Linux
 [[linux tip]]
 
+[[ubuntu-grub-설정을-통한-기본-부팅-바꾸기]]
+
+## macOS
 [[MAC 단축키]]
 
 ---
