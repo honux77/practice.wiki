@@ -1,7 +1,5 @@
-# TIPS for IT Developers 
-여기는 여러가지 분야의 팁들을 모아놓은 곳입니다.
-
-## Programming
+## TIPS for IT Engineers
+ 
 ### Python
 [[파이썬 개발환경 세팅하기]]
 
