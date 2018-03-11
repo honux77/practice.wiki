@@ -1,0 +1,36 @@
+## 설치
+적당한 버전을 홈페이지(https://anaconda.org/)에서 다운받아 설치한다. 
+
+## 버전 확인 및 업데이트
+```
+conda --version
+conda update conda
+```
+
+## 환경 만들기
+```
+conda create -n myenv python=3.5 [패키지이름]
+```
+
+## 설치된 환경 확인
+```
+conda info --envs
+```
+현재 적용중인 환경에는 *이 붙어 있다.
+
+## 적용
+- windows: `activate myenv`
+- mac: `source activate myenv`
+
+## 추가 패키지 설치
+```
+conda install -n myenv scipy
+```
+
+## 환경 설정 삭제 
+```
+conda remove -n myenv--all
+```
+
+### 참고 문서
+https://conda.io/docs/user-guide/getting-started.html#
