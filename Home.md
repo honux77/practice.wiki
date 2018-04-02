@@ -5,7 +5,7 @@
 
 [[virtualenv only]]
 
-[[conda 사용법]]
+[[conda  간단 사용법]]
 
 [파이썬 포맷 스트링](https://pyformat.info/)
 
