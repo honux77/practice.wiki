@@ -27,7 +27,14 @@ conda info --envs
 conda install -n myenv scipy
 ```
 
+## 적용환경에서 나오기
+
+```bash
+source deactivate
+```
+
 ## 환경 설정 삭제 
+
 ```
 conda remove -n myenv--all
 ```
