@@ -1,6 +1,7 @@
 ## TIPS for IT Engineers
  
 ### Python
+
 [[파이썬 개발환경 세팅하기]]
 
 [[virtualenv only]]
@@ -10,6 +11,7 @@
 [파이썬 포맷 스트링](https://pyformat.info/)
 
 ### Java
+
 [[mac eclipse 단축키]]
 
 ---
@@ -26,7 +28,7 @@
 
 [[MAC 단축키]]
 
-[맥에서 마우스 커서 돋보기로 활용하기](mac zoon in and out)
+[맥에서 마우스 커서 돋보기로 활용하기](mac-zoon-in-and-out)
 
 ---
 ## Cloud & Server && Infra
