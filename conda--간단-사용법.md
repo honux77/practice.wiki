@@ -1,18 +1,23 @@
 ## 설치
-적당한 버전을 홈페이지(https://anaconda.org/)에서 다운받아 설치한다. 
+적당한 버전을 홈페이지에서 다운받아 설치한다. 
+
+[미니콘다 바로가기](https://conda.io/miniconda.html)
 
 ## 버전 확인 및 업데이트
+
 ```
 conda --version
 conda update conda
 ```
 
 ## 환경 만들기
+
 ```
 conda create -n myenv python=3.5 [패키지이름]
 ```
 
 ## 설치된 환경 확인
+
 ```
 conda info --envs
 ```
@@ -23,6 +28,7 @@ conda info --envs
 - mac: `source activate myenv`
 
 ## 추가 패키지 설치
+
 ```
 conda install -n myenv scipy
 ```
@@ -40,4 +46,5 @@ conda remove -n myenv--all
 ```
 
 ### 참고 문서
+
 https://conda.io/docs/user-guide/getting-started.html#
