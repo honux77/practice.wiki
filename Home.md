@@ -15,15 +15,22 @@
 ---
 
 ## Linux
+
 [[linux tip]]
 
 [[ubuntu grub 설정을 통한 기본 부팅 바꾸기]]
 
+---
+
 ## macOS
+
 [[MAC 단축키]]
+
+[맥에서 마우스 커서 돋보기로 활용하기](mac zoon in and out)
 
 ---
 ## Cloud & Server && Infra
+
 [[Let's Encrypt]]
 
 [[AWS-codecommit-을-활용한-무료-비공개-git-저장소-사용하기]]
@@ -53,6 +60,7 @@
 [마크다운 프레젠테이션 도구](https://gist.github.com/honux77/ac767c94d41575d0a920b55690e78537)
 
 ### 부록
+
 [여러 학습 사이트들](learn)
 
 [웹 개발자가 되는 방법](web-developer)
