@@ -42,7 +42,7 @@ source deactivate
 ## 환경 설정 삭제 
 
 ```
-conda remove -n myenv--all
+conda remove -n myenv --all
 ```
 
 ### 참고 문서
