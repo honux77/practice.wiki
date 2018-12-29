@@ -18,6 +18,8 @@
 
 ## Linux
 
+[[ubuntu-18.04-한국어-locale-설정]]
+
 [[linux tip]]
 
 [[ubuntu grub 설정을 통한 기본 부팅 바꾸기]]
