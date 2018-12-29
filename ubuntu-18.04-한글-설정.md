@@ -27,8 +27,10 @@ sudo dpkg-reconfigure locales
 ```
 sudo apt-get install language-pack-ko
 sudo locale-gen ko_KR.UTF-8
+sudo -i
 cat << 'EOF' > /etc/default/locale
 LANG="ko_KR.UTF-8"
 LANGUAGE="ko_KR:ko:en_US:en"
 EOF
+exit
 ```
