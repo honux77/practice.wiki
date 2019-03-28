@@ -25,6 +25,7 @@
 [[ubuntu grub 설정을 통한 기본 부팅 바꾸기]]
 
 [[Install postgreSQL on ubuntu]]
+
 ---
 
 ## macOS
