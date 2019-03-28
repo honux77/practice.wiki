@@ -37,7 +37,7 @@ sudo -i
 cd /etc/postgresql/10/main
 vi postgresql.conf
 ```
-search for listen_addresses , and set it to '*' 
+listen_addresses 부분을 아래처럼 고친다. 
 
 > listen_addresses = '*'
 
