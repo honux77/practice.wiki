@@ -26,6 +26,8 @@
 
 [[Install postgreSQL on ubuntu]]
 
+[[tmux 간단 팁]]
+
 ---
 
 ## macOS
