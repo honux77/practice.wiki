@@ -12,7 +12,8 @@
 
 ### Java
 
-[[mac eclipse 단축키]]
+- [[mac eclipse 단축키]]
+- [[Set-default-JDK-for-mac]]
 
 ---
 
