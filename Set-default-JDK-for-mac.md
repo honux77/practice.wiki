@@ -14,16 +14,15 @@
 
 `java_home -v <버전>` 명령을 이용해서 JAVA_HOME 환경변수를 설정한다. 해당 내용을 .bashrc 나 .zshrc 파일에 추가한다.
 
-```
+```bash
 export JAVA_HOME=`/usr/libexec/java_home -v 1.8`
-```
 ```
 
 ## PATH에 추가
 
 PATH 환경변수에 JAVA_HOME/bin 을 추가한다.
 
-```
+```bash
 export PATH=$PATH:$JAVA_HOME/bin
 ```
 
@@ -31,6 +30,6 @@ export PATH=$PATH:$JAVA_HOME/bin
 
 - 아래 명령에서 버전만 삭제할 버전으로 바꾸자
 
-```
+```bash
 sudo rm -rf /Library/Java/JavaVirtualMachines/jdk1.8.0_111.jdk
 ```
