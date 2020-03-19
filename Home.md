@@ -1,6 +1,6 @@
-## TIPS for IT Engineers
+# TIPS for IT Engineers
  
-### Python
+## Python
 
 [[파이썬 개발환경 세팅하기]]
 
@@ -10,10 +10,16 @@
 
 [파이썬 포맷 스트링](https://pyformat.info/)
 
-### Java
+---
+
+## Java
 
 - [[mac eclipse 단축키]]
 - [[Set default JDK for mac]]
+
+### Spring setting
+
+- [[logback]]
 
 ---
 
