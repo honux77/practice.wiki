@@ -44,6 +44,13 @@
 [맥에서 마우스 커서 돋보기로 활용하기](mac-zoon-in-and-out)
 
 ---
+
+## Windows
+
+[[PowerShell utf-8 설정]]
+
+---
+
 ## Cloud & Server && Infra
 
 [[Let's Encrypt]]
