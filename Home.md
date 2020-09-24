@@ -49,6 +49,8 @@
 
 [[PowerShell utf-8 설정]]
 
+[[PowerShell 디렉토리 지우기]]
+
 ---
 
 ## Cloud & Server && Infra
