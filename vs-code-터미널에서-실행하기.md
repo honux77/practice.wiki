@@ -4,7 +4,14 @@
 2. cmd (ctrl) + shift + p 를 눌러 커맨드 팔레트를 연다.
 3. shell command를 타이핑해서 "Install Code command in PATH" 를 찾아서 선택하면 완료.
 
-출처: https://code.visualstudio.com/docs/setup/mac
+## 실행
+
+터미널의 실행을 원하는 폴더(ex: ~/hello) 에서 아래처럼 실행하면 된다.
+
+```bash
+cd ~/hello
+code ./
+```
 
 ## 대안
 
@@ -15,3 +22,5 @@ cat << EOF >> ~/.zprofile
 export PATH="\$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 EOF
 ```
+
+출처: https://code.visualstudio.com/docs/setup/mac
