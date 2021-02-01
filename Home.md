@@ -80,7 +80,7 @@
 
 [mysql 한글 깨짐 수정](mysql-ko-utf8)
 
-[vs code 터미널에서 실행하기]
+[[vs code 터미널에서 실행하기]]
 
 [intelliJ에서 스프링 프로젝트 시작하기](intelli-spring)
 
