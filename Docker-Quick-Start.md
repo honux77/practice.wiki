@@ -70,4 +70,28 @@ docker push <my-hub-id>/mysql8-scott
 
 이제 도커 허브에 가면 내 이미지를 볼 수 있다.
 
+## 현재 컨테이너 중지 및 삭제
+
+```
+docker stop mysql8
+docker rm mysql8
+```
+
+## 현재 이미지 삭제
+
+```
+docker images
+docker rmi f841da 
+```
+
+이미지 체크섬을 이용해서 로컬에 저장된 이미지를 삭제할 수 있다.
+
+## 만든 이미지 재활용하기
+
+```
+docker start --name mysql8a -p 3307:3306 -d <my-hub-id>/mysql8-scott
+```
+
+이렇게 만들면 3307 포트로 접속을 해야 한다.
+
 <끝>
