@@ -12,6 +12,8 @@
 
 [[파이썬 개발환경 세팅하기]]
 
+[[pipenv 사용법]]
+
 [[virtualenv only]]
 
 [[conda  간단 사용법]]
